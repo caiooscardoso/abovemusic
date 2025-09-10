@@ -1,0 +1,118 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  header {
+    background-color: #202020;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.7);
+  }
+  
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  header p {
+    font-size: 1.1rem;
+    color: #bbb;
+  }
+  
+  main {
+    flex: 1;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .video-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+  
+  .video-item {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 8px rgba(0,0,0,0.7);
+    transition: transform 0.3s ease;
+  }
+  
+  .video-item:hover,
+  .video-item:focus-within {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff3c00;
+  }
+  
+  .video-item img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .video-item h2 {
+    padding: 0.8rem;
+    font-size: 1rem;
+    text-align: center;
+    background-color: #2a2a2a;
+  }
+  
+  a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+  }
+  
+  footer {
+    background-color: #202020;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #888;
+  }
+  
+  /* Responsividade */
+  
+  /* Até 1200px */
+  @media (max-width: 1200px) {
+    .video-gallery {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  /* Até 800px */
+  @media (max-width: 800px) {
+    .video-gallery {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  /* Até 500px */
+  @media (max-width: 500px) {
+    .video-gallery {
+      grid-template-columns: 1fr;
+    }
+  
+    header h1 {
+      font-size: 1.8rem;
+    }
+  
+    main {
+      padding: 1rem;
+    }
+  }
